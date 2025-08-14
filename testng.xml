@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test verbose="2" preserve-order="true" name="D:/Learnning/Maven/TestNG/TestNG_Assignment">
+        <classes>
+            <class name="com.saucedemo.ShoppingCartVerification">
+                <methods>
+                    <include name="getTitle"/>
+                    <include name="userLogin"/>
+                    <include name="menuButtonVerification"/>
+                    <include name="itemOneVerification"/>
+                    <include name="itemTwoVerification"/>
+                    <include name="yourCartPage"/>
+                    <include name="checkoutPageInvalidScenario"/>
+                    <include name="checkoutPageValidScenario"/>
+                    <include name="overViewPage"/>
+                    <include name="checkoutCompletePage"/>
+                    <include name="logOut"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
